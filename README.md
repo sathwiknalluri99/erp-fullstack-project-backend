@@ -127,4 +127,4 @@ src/main/resources/
 4. Create controller in `controller/` package
 
 ### Database Migrations
-The application uses JPA auto-ddl with `update` strategy. For production, consider using Flyway or Liquibase for proper migrations.
+The application uses JPA auto-ddl with `update` strategy. For production, consider using Flyway or Liquibase for proper migrations..
