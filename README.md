@@ -128,3 +128,4 @@ src/main/resources/
 
 ### Database Migrations
 The application uses JPA auto-ddl with `update` strategy. For production, consider using Flyway or Liquibase for proper migrations..
+.
